@@ -81,3 +81,7 @@ __pycache__
 # Local Codex design QA artifacts
 /.design-qa/
 /design-qa.md
+
+# Local fork-and-run-local overrides
+docker-compose.override.yml
+scripts/infisical-app.env
